@@ -3,7 +3,7 @@
 - Sofia Diogo
 
 - 
-#ArtAuctions
+# ArtAuctions
 
 Sistema académico de gestão de obras de arte e leilões, desenvolvido em Java no âmbito da unidade curricular de Algoritmos e Estruturas de Dados.
 Sobre o projeto
@@ -21,7 +21,7 @@ Funcionalidades
 - Persistência de dados entre execuções.
 
 
-##Tecnologias
+## Tecnologias
 
 - Java
 - Eclipse
