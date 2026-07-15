@@ -1,27 +1,29 @@
-Developed with assistance from AI tools and in collaboration with colleagues
-- João Simões
-- Sofia Diogo
-
 # ArtAuctions
 
-Sistema académico de gestão de obras de arte e leilões, desenvolvido em Java no âmbito da unidade curricular de Algoritmos e Estruturas de Dados.
-Sobre o projeto
+Academic system for managing artworks and auctions, developed in Java as part of the Algorithms and Data Structures course
 
-ArtAuctions é uma aplicação em consola para registo de utilizadores e artistas, criação de obras, organização de leilões e submissão de propostas de compra. O projeto foi desenvolvido em grupo, em contexto universitário, com foco em modelação de dados e aplicação de estruturas de dados.
-Funcionalidades
+## About the project
 
-- Registo de utilizadores e artistas.
-- Criação e consulta de obras de arte.
-- Criação de leilões.
-- Associação de obras a leilões.
-- Submissão e análise de licitações.
-- Encerramento de leilões com apuramento do vencedor.
-- Listagens e consultas de informação do sistema.
-- Persistência de dados entre execuções.
+ArtAuctions is a console-based application for registering users and artists, creating artworks, organizing auctions, and submitting purchase bids. The project was developed in a university context, with a strong focus on data modeling and the practical use of data structures.
+
+## Features
+- User and artist registration.
+- Artwork creation and information lookup.
+- Auction creation and management.
+- Adding artworks to auctions.
+- Bid submission and processing.
+- Auction closing with winner selection.
+- System-wide listings and queries.
+- Data persistence across executions through Java serialization.
 
 
-## Tecnologias
+## Technologies
 
 - Java
 - Eclipse
-- Serialização de objetos em Java
+- 
+## Authorship
+
+Developed in collaboration with:
+- João Simões
+- Sofia Diogo
