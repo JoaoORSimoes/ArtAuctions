@@ -21,7 +21,7 @@ ArtAuctions is a console-based application for registering users and artists, cr
 
 - Java
 - Eclipse
-- 
+
 ## Authorship
 
 Developed in collaboration with:
