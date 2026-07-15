@@ -1,4 +1,4 @@
-#Developed with assistance from AI tools and in collaboration with colleagues
+Developed with assistance from AI tools and in collaboration with colleagues
 - João Simões
 - Sofia Diogo
 
