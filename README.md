@@ -2,7 +2,6 @@
 - João Simões
 - Sofia Diogo
 
-- 
 # ArtAuctions
 
 Sistema académico de gestão de obras de arte e leilões, desenvolvido em Java no âmbito da unidade curricular de Algoritmos e Estruturas de Dados.
